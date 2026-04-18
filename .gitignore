@@ -1,0 +1,45 @@
+# --- Embedded Python venv (this project root is also a venv) ---
+bin/
+include/
+lib/
+lib64
+pyvenv.cfg
+share/
+
+# --- Large / vendored SDK & TTS binaries (reinstall locally) ---
+libdev_v2.1.0_8/
+piper/models/
+piper/runtime/
+
+# --- Images & camera captures ---
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.ico
+frames/
+
+# --- Logs ---
+memory_log.txt
+memory_trace.txt
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# --- Build / OS ---
+build/
+.DS_Store
+
+# --- Runtime audio (see also runtime/.gitignore) ---
+runtime/*.wav
+
+# --- Local secrets ---
+.env

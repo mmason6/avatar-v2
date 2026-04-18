@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Avatar V2</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <section class="avatar-column" aria-label="Avatar">
+      <div class="status" id="status">IDLE</div>
+      <button type="button" class="audio-hint-btn" id="audioHint" aria-label="Enable speech and lip-sync in this tab">
+        Enable audio & lip-sync (click once)
+      </button>
+      <p class="audio-hint-note" id="audioHintNote">
+        Speech plays in this browser tab. Click once so autoplay is allowed — your browser requires it.
+      </p>
+
+      <div class="avatar-stage" id="avatarStage">
+        <div class="face-layer" id="face">
+          <div class="eyes">
+            <div class="eye"></div>
+            <div class="eye"></div>
+          </div>
+          <div class="mouth-wrap">
+            <div class="mouth idle-mouth" id="mouth"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="interpreter-column" aria-label="Interpreter pane">
+      <div class="camera-preview-inline" role="img" aria-label="Live camera — what the system sees">
+        <img id="cameraPreview" src="" alt="Live camera preview" width="320" height="240" decoding="async" />
+      </div>
+      <header class="interpreter-header">
+        <h1>Interpreter</h1>
+        <p class="interpreter-sub">Conduit layer — validation before action (placeholders).</p>
+      </header>
+
+      <div class="interpreter-section">
+        <h2>Current perception</h2>
+        <p class="interpreter-body" id="interpPerception">—</p>
+      </div>
+      <div class="interpreter-section">
+        <h2>Inferred user state</h2>
+        <p class="interpreter-body" id="interpUserState">—</p>
+      </div>
+      <div class="interpreter-section">
+        <h2>Task interpretation</h2>
+        <p class="interpreter-body" id="interpTask">—</p>
+      </div>
+      <div class="interpreter-section">
+        <h2>Planned action</h2>
+        <p class="interpreter-body" id="interpAction">—</p>
+      </div>
+      <div class="interpreter-section">
+        <h2>Tool payload preview</h2>
+        <pre class="interpreter-pre" id="interpTool">—</pre>
+      </div>
+      <div class="interpreter-section">
+        <h2>Response (spoken)</h2>
+        <p class="interpreter-body" id="interpResponse">—</p>
+      </div>
+      <div class="interpreter-section">
+        <h2>Confidence</h2>
+        <p class="interpreter-body" id="interpConfidence">—</p>
+      </div>
+    </aside>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
